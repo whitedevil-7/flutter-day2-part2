@@ -4,7 +4,7 @@ A beginner-friendly single-page portfolio website built with **Flutter Web**.
 
 ---
 
-## 📁 Project Structure
+## 📁 Project Structure/
 
 ```
 lib/
